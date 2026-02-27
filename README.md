@@ -31,6 +31,8 @@ Usar un navegador compatible (Chrome o Edge).
 
 ### 🔧 Procedimiento
 
+Enlace webflasher: https://adafruit.github.io/Adafruit_WebSerial_ESPTool/
+
 1. Mantener pulsado el botón **BOOT**
 2. Pulsar **RST**
 3. Soltar **BOOT**
@@ -61,6 +63,10 @@ El dispositivo:
 
 - Se desconectará automáticamente  
 - Se volverá a montar como unidad llamada **CIRCUITPY**
+
+---
+
+# 💾 Descarga del Bundle:https://circuitpython.org/libraries
 
 ---
 
@@ -133,6 +139,14 @@ GPIO → GND
 no funciona, probar con:
 
 GPIO → 3.3V
+
+---
+
+# Tabla de Nemonicos para construir los payloads:
+
+https://github.com/wirebits/BLEDuck?tab=readme-ov-file#mnemonic-table
+
+---
 
 # 🧾 Diagnóstico
 
