@@ -144,7 +144,7 @@ GPIO → 3.3V
 
 # Tabla de Nemonicos para construir los payloads:
 
-https://github.com/wirebits/BLEDuck?tab=readme-ov-file#mnemonic-table
+https://github.com/wirebits/BLEDuck?tab=readme-ov-file#supported-mnemonics
 
 ---
 
